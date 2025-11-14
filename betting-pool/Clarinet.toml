@@ -1,0 +1,11 @@
+[project]
+name = "betting-pool"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.live-bet]
+path = "contracts/live-bet.clar"
+depends_on = []
